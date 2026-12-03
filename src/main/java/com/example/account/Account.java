@@ -1,0 +1,45 @@
+package com.example.account;
+
+public class Account {
+
+    private int id;
+    private int userId;
+    private int moneyAmount;
+
+    public Account(int id, int userId, int moneyAmount) {
+        this.id = id;
+        this.userId = userId;
+        this.moneyAmount = moneyAmount;
+    }
+
+    public int deposit(int amount) {
+        moneyAmount = moneyAmount + amount;
+        return moneyAmount;
+    }
+
+    public int withdraw(int amount) {
+        moneyAmount = moneyAmount - amount;
+        return moneyAmount;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public int getUserId() {
+        return userId;
+    }
+
+    public int getMoneyAmount() {
+        return moneyAmount;
+    }
+
+    @Override
+    public String toString() {
+        return "Account{" +
+                "id=" + id +
+                ", userId=" + userId +
+                ", moneyAmount=" + moneyAmount +
+                '}';
+    }
+}
