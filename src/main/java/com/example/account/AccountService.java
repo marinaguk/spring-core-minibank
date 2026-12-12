@@ -59,7 +59,8 @@ public class AccountService {
         List<Integer> userAccounts = new ArrayList<>();
 
         for (Map.Entry<Integer, Account> account : accounts.entrySet()) {
-            if (account.getValue().getUserId() == userId ) {
+            if (account.getValue().getUserId() == userId
+                    && account.getKey() != id) {
                 userAccounts.add(account.getKey());
             }
         }
